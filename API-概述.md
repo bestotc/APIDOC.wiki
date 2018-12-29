@@ -13,6 +13,7 @@ API 概览
 | 获取账户信息 | /v1/api/openotc/account |POST  Content-Type:application-json|获取账户信息|Y|
 | 获取币种参考价 | /v1/api/openotc/price |POST Content-Type:application-json|获取币种参考价|Y|
 | 买币下单 | /v2/api/openotc/order/buy |POST Content-Type:application-json|买币下单|Y|
+| 卖币下单 | /v1/api/openotc/order/sell |POST Content-Type:application-json|卖币下单|Y|
 | 确认付款 | /v1/api/openotc/order/buy/confirmPay |POST Content-Type:application-json|确认付款|Y|
 | 撤销订单 | /v1/api/openotc/order/cancel |POST Content-Type:application-json|撤销订单|Y|
 | 订单列表 | /v1/api/openotc/order/list |POST Content-Type:application-json|订单列表|Y|
