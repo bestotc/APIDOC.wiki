@@ -17,6 +17,7 @@ API 概览
 | 批量查询订单列表 | /v1/api/openotc/order/list/batch |POST|批量查询订单列表|Y|
 | 订单详情 | /v1/api/openotc/order/detail |POST|订单详情|Y|
 
+## 订单状态变化异步通知
 
 ## 申诉接口列表
 | 接口名称 | 请求方法   |  类型  |描述|需要验签
@@ -27,5 +28,6 @@ API 概览
 | 取申诉消息列表 | /v1/api/openotc/order/appeal/message/list |POST| |Y|
 | 处理申诉(关闭订单，继续交易) | /v1/api/openotc/order/appealDeal |POST|与当前接口一样|Y|
 
+## 申诉消息的异步通知
 
 
