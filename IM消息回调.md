@@ -10,7 +10,7 @@
 
 ## 接收新消息推送通知
 
-协议 POST  Content-Type:application/json
+协议 POST  Content-Type:application/json; charset=UTF-8
 
 ### 推送内容示例：
 ```
